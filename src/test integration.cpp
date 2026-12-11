@@ -63,24 +63,26 @@ int main()
     displayMedicine(emptyStack);
     popMedicine(emptyStack);
 
-    cout << "\nTesting full Queue:" << endl;
+    cout << "\nTesting Queue with 5 elements:" << endl;
     Queue fullQueue;
 
-    for (int i = 1; i <= 100; i++)
+    for (int i = 1; i <= 5; i++)
     {
         fullQueue.enqueuePrescription(i, "Patient", 101, 1);
     }
 
-    fullQueue.enqueuePrescription(101, "Patient", 101, 1);
+    cout << "Trying to add the 6th prescription:" << endl;
+    fullQueue.enqueuePrescription(6, "Patient", 101, 1);
 
-    cout << "\nTesting full Stack:" << endl;
+    cout << "\nTesting Stack with 5 elements:" << endl;
     Stack fullStack;
 
-    for (int i = 1; i <= 100; i++)
+    for (int i = 1; i <= 5; i++)
     {
         pushMedicine(fullStack, m1);
     }
 
+    cout << "Trying to add the 6th medicine:" << endl;
     pushMedicine(fullStack, m2);
 
     cout << "\n===== INVALID TESTING =====" << endl;
