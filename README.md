@@ -66,14 +66,13 @@ Stack Implementation
 
 The Stack implementation provides the following operations:
 
-1. Initialize Stack: Initializes the stack and sets the top position to -1.
-2. Push Medicine: Adds a dispensed medicine to the top of the stack.
-3. Pop Medicine: Removes the most recently dispensed medicine from the stack.
-4. Peek Medicine: Displays the most recently dispensed medicine without removing it.
-5. Display Stack: Displays all medicines currently stored in the stack.
-6. Check if Stack is Empty: Checks whether the stack contains any medicines.
-7. Check if Stack is Full: Checks whether the stack has reached its maximum capacity.
-8. Stack Size: Returns the current number of medicines stored in the stack.
+1. Push Medicine: Adds a dispensed medicine to the top of the stack.
+2. Pop Medicine: Removes the most recently dispensed medicine from the stack.
+3. Peek Medicine: Displays the most recently dispensed medicine without removing it.
+4. Display Stack: Displays all medicines currently stored in the stack.
+5. Check if Stack is Empty: Checks whether the stack contains any medicines.
+6. Check if Stack is Full: Checks whether the stack has reached its maximum capacity.
+7. Stack Size: Returns the current number of medicines stored in the stack.
 
 
 2.Farida's Contribution
