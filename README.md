@@ -1,4 +1,7 @@
 # Pharmacy-Order-Desk
+CS212 Data Structure Project - Pharmacy Order Desk
+Pharmacy Order Desk System
+
 
 1. Setup
 
@@ -52,6 +55,8 @@ When the program starts, the main menu appears. Enter the number of the operatio
 
 If you enter something that is not a number, the program asks you to enter a number only. If you enter a number that is not in the menu, the program shows "Invalid choice."
 
+5.Contributions
+
 
 5.Contributions
 
@@ -61,14 +66,14 @@ Stack Implementation
 
 The Stack implementation provides the following operations:
 
-1. Initialize Stack: Initializes the stack and sets the top position to -1.
-2. Push Medicine: Adds a dispensed medicine to the top of the stack.
-3. Pop Medicine: Removes the most recently dispensed medicine from the stack.
-4. Peek Medicine: Displays the most recently dispensed medicine without removing it.
-5. Display Stack: Displays all medicines currently stored in the stack.
-6. Check if Stack is Empty: Checks whether the stack contains any medicines.
-7. Check if Stack is Full: Checks whether the stack has reached its maximum capacity.
-8. Stack Size: Returns the current number of medicines stored in the stack.
+1. Push Medicine: Adds a dispensed medicine to the top of the stack.
+2. Pop Medicine: Removes the most recently dispensed medicine from the stack.
+3. Peek Medicine: Displays the most recently dispensed medicine without removing it.
+4. Display Stack: Displays all medicines currently stored in the stack.
+5. Check if Stack is Empty: Checks whether the stack contains any medicines.
+6. Check if Stack is Full: Checks whether the stack has reached its maximum capacity.
+7. Stack Size: Returns the current number of medicines stored in the stack.
+
 
 2.Farida's Contribution
 
@@ -88,6 +93,7 @@ Implemented the Inorder Traversal function:
 displayInOrder: Uses recursion to traverse the left subtree, display the current medicine's information, and then traverse the right subtree.
 
 This displays all medicines in ascending order according to their IDs.
+
 
 3. Loogy's Contribution
 
@@ -123,6 +129,7 @@ Implemented two searching methods:
 
 We focused on searching instead of sorting because finding medicines by ID is important for the pharmacy system.
 
+
 4.Eman's Contribution
 
 Main Menu and Integration (main.cpp)
@@ -154,27 +161,26 @@ The menu has 10 options:
 The helper functions findMedicine (for the Linked List) and findBSTMedicine (for the BST) are used to locate medicines by ID.
 Deletion from the BST (deleteBST in BST.cpp) is also part of this work.
 
+
 5.Maha's Contribution
 
 Queue Functions (Prescriptions)
 
 The Queue stores prescriptions in a circular array with a maximum capacity of 100 prescriptions. Each prescription contains: prescription ID, patient name, medicine ID, and quantity.
 
-1. initializeQueue: Resets the Queue to an empty state (front = -1, rear = -1, count = 0).
+1. enqueuePrescription: Adds a new prescription to the end of the Queue. The program checks if the Queue is full and if the prescription ID already exists before adding it.
 
-2. enqueuePrescription: Adds a new prescription to the end of the Queue. The program checks if the Queue is full and if the prescription ID already exists before adding it.
+2. dequeuePrescription: Removes the first prescription from the Queue. If the Queue is empty, a message is displayed.
 
-3. dequeuePrescription: Removes the first prescription from the Queue. If the Queue is empty, a message is displayed.
+3. peekPrescription: Shows the first prescription in the Queue (ID, patient name, medicine ID, and quantity) without removing it.
 
-4. peekPrescription: Shows the first prescription in the Queue (ID, patient name, medicine ID, and quantity) without removing it.
+4. displayQueue: Shows all prescriptions stored in the Queue in the order they were added.
 
-5. displayQueue: Shows all prescriptions stored in the Queue in the order they were added.
+5. isQueueEmpty: Returns true if the Queue has no prescriptions.
 
-6. isQueueEmpty: Returns true if the Queue has no prescriptions.
+6. isQueueFull: Returns true if the Queue has reached 100 prescriptions.
 
-7. isQueueFull: Returns true if the Queue has reached 100 prescriptions.
-
-8. queueSize: Returns the current number of prescriptions in the Queue.
+7. queueSize: Returns the current number of prescriptions in the Queue.
 
 BST Functions (Medicine Search)
 
@@ -183,6 +189,7 @@ The BST stores medicines ordered by medicine ID, which makes searching faster.
 1. isDuplicateID: Checks if a medicine ID already exists in the BST. Returns true if found, otherwise false.
 
 2. insertBST: Inserts a medicine into the BST based on its ID. Smaller IDs go to the left and larger IDs go to the right.If the ID already exists, a message is displayed and the medicine is not added.
+
 
 6.Abdallah's Contribution
 

@@ -50,7 +50,6 @@ int main() {
     Queue queue;
     Stack stack;
 
-    
     int choice;
 
     cout << "Welcome to Pharmacy Order Desk!" << endl;
